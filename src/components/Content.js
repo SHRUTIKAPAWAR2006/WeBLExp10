@@ -2,7 +2,7 @@ function Content() {
   const services = ["Web Design", "App Development", "UI/UX"];
 
   return (
-    <section>
+    <section id="services">
       <h2>Our Services</h2>
       <ul>
         {services.map((item, index) => (
